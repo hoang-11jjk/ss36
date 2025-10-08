@@ -1,0 +1,22 @@
+{
+    "tasks":[
+        {
+            "id":1,
+            "taskName": "Hoc Redux tool kit",
+            "complete": false,
+            "priority": "High"
+        },
+        {
+            "id":2,
+            "taskName": "Hoc React router",
+            "complete": true,
+            "priority": "Medium"
+        },
+        {
+            "id":3,
+            "taskName": "Hoc TypeScript",
+            "complete": false,
+            "priority": "Low"
+        }
+    ]
+}
